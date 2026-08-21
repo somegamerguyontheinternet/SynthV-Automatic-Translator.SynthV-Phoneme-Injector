@@ -1,0 +1,18 @@
+#pragma once
+
+#define IDD_MAIN_DIALOG        101
+#define IDC_BTN_BROWSE         1001
+#define IDC_EDIT_SYNTHV_PATH   1002
+#define IDC_COMBO_SOURCE_LANG  1003
+#define IDC_COMBO_TARGET_LANG  1004
+#define IDC_BTN_LAUNCH         1005
+#define IDC_STATUS_TEXT        1006
+#define IDC_STATIC_TITLE       1007
+#define IDC_STATIC_SOURCE      1008
+#define IDC_STATIC_TARGET      1009
+#define IDC_STATIC_PATH        1010
+#define IDC_LIST_SOURCE_LANGS  1011
+#define IDC_LIST_TARGET_LANGS  1012
+#define IDC_EDIT_SVP_PATH      1013
+#define IDC_BTN_BROWSE_SVP     1014
+#define IDC_STATIC_SVP         1015
